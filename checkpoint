@@ -1,0 +1,2 @@
+model_checkpoint_path: "poet_generation_tensorflow"
+all_model_checkpoint_paths: "poet_generation_tensorflow"
